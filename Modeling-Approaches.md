@@ -4,6 +4,7 @@
    - https://machinelearningmastery.com/how-to-develop-a-word-level-neural-language-model-in-keras/
    - https://machinelearningmastery.com/develop-character-based-neural-language-model-keras/
    - https://medium.freecodecamp.org/applied-introduction-to-lstms-for-text-generation-380158b29fb3
+ - overfitting: https://towardsdatascience.com/handling-overfitting-in-deep-learning-models-c760ee047c6e
  - train/test split: https://machinelearningmastery.com/evaluate-performance-deep-learning-models-keras/
  - https://medium.com/@MilkKnight/build-your-lstm-language-model-with-tensorflow-3416142c9919
 
