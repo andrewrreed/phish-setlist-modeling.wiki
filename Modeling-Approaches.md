@@ -5,6 +5,7 @@
    - https://machinelearningmastery.com/develop-character-based-neural-language-model-keras/
    - https://medium.freecodecamp.org/applied-introduction-to-lstms-for-text-generation-380158b29fb3
  - overfitting: https://towardsdatascience.com/handling-overfitting-in-deep-learning-models-c760ee047c6e
+ - where to apply dropout: https://www.researchgate.net/publication/308849574_Where_to_apply_dropout_in_recurrent_neural_networks_for_handwriting_recognition
  - train/test split: https://machinelearningmastery.com/evaluate-performance-deep-learning-models-keras/
  - https://medium.com/@MilkKnight/build-your-lstm-language-model-with-tensorflow-3416142c9919
 
