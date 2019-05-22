@@ -8,3 +8,4 @@
 
 ## Building a Web App
 - https://scotch.io/tutorials/build-your-first-python-and-django-application 
+- https://towardsdatascience.com/there-are-two-very-different-ways-to-deploy-ml-models-heres-both-ce2e97c7b9b1
