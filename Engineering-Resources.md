@@ -1,12 +1,23 @@
 # Engineering Resources
 
 ## Deploying model as rest API: 
+
+### AWS Lambda
 - Use this: https://towardsdatascience.com/how-to-deploy-a-machine-learning-model-on-aws-lambda-24c36dcaed20
 - Lambda for ML API + Flask for app: https://towardsdatascience.com/simple-deployment-of-web-app-ml-model-apis-tutorial-2ece8e66d98c
-- https://medium.com/applied-data-science/the-full-stack-data-scientist-part-1-productionise-your-models-with-django-apis-7799b893ce7c
 - https://medium.freecodecamp.org/what-we-learned-by-serving-machine-learning-models-using-aws-lambda-c70b303404a1
-- https://quickleft.com/blog/command-line-tutorials-curl/
+
+### Flask
 - https://mikulskibartosz.name/a-comprehensive-guide-to-putting-a-machine-learning-model-in-production-using-flask-docker-and-e3176aa8d1ce
+
+### Django
+- https://medium.com/applied-data-science/the-full-stack-data-scientist-part-1-productionise-your-models-with-django-apis-7799b893ce7c
+
+### AWS Sagemaker
+- https://machine-learning-company.nl/deploy-machine-learning-model-rest-api-using-aws/
+
+### Testing
+- https://quickleft.com/blog/command-line-tutorials-curl/
 
 ## Building a Web App
 - https://scotch.io/tutorials/build-your-first-python-and-django-application 
