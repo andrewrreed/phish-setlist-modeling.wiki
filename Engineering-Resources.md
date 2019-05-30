@@ -9,6 +9,7 @@
 
 ### Flask
 - https://mikulskibartosz.name/a-comprehensive-guide-to-putting-a-machine-learning-model-in-production-using-flask-docker-and-e3176aa8d1ce
+- https://hackernoon.com/deploy-a-machine-learning-model-using-flask-da580f84e60c
 
 ### Django
 - https://medium.com/applied-data-science/the-full-stack-data-scientist-part-1-productionise-your-models-with-django-apis-7799b893ce7c
