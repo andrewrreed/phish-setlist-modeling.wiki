@@ -7,6 +7,9 @@
 - Lambda for ML API + Flask for app: https://towardsdatascience.com/simple-deployment-of-web-app-ml-model-apis-tutorial-2ece8e66d98c
 - https://medium.freecodecamp.org/what-we-learned-by-serving-machine-learning-models-using-aws-lambda-c70b303404a1
 
+### AWS ECS
+-  https://www.freecodecamp.org/news/amazon-ecs-terms-and-architecture-807d8c4960fd/
+
 ### Flask
 - use this: https://towardsdatascience.com/simple-way-to-deploy-machine-learning-models-to-cloud-fd58b771fdcf
 - https://medium.com/analytics-vidhya/how-to-deploy-machine-learning-models-using-flask-docker-and-google-cloud-platform-gcp-6e7bf1b339d5
