@@ -8,6 +8,7 @@
 - https://medium.freecodecamp.org/what-we-learned-by-serving-machine-learning-models-using-aws-lambda-c70b303404a1
 
 ### AWS ECS
+-  https://medium.com/underscoretec/deploy-your-own-custom-docker-image-on-amazon-ecs-b1584e62484
 -  https://www.freecodecamp.org/news/amazon-ecs-terms-and-architecture-807d8c4960fd/
 
 ### Flask
