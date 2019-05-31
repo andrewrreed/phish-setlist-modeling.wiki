@@ -19,6 +19,9 @@
 ### Django
 - https://medium.com/applied-data-science/the-full-stack-data-scientist-part-1-productionise-your-models-with-django-apis-7799b893ce7c
 
+### Docker + Conda
+- http://www.easy-analysis.com/dockerizing-python-flask-app-and-conda-environment/
+
 ### AWS Sagemaker
 - https://machine-learning-company.nl/deploy-machine-learning-model-rest-api-using-aws/
 
